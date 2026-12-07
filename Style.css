@@ -1,6 +1,6 @@
 body {
     background-color: #0F172A;
-    color: whitesmoke;
+    color: #ceb4ff;
     font-family: "Times New Roman", Arial, serif;
 }
 
@@ -17,6 +17,7 @@ button {
 button:hover {
     border-radius: 6px;
     background-color: #121212;
+    text-shadow: 2px 2px 5px #D6AD55;
 }
 
 h1 {
@@ -31,7 +32,7 @@ h1 {
 #Welcome_para {
     text-align: justify;
     text-indent: 20px;
-    white-space: pre-line;
+    line-height: 1.4;
 }
 
 .Links_Buttons button {
@@ -51,7 +52,7 @@ footer {
 footer > button {
     color: #FFFFFF;
     background-color: #121212;
-    text-decoration: solid;
+    text-decoration: none;
 }
 
 #Git_Link:hover {
