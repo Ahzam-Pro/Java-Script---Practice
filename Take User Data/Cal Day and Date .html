@@ -3,15 +3,44 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
+	<title>Calculate Day</title>
+
+<style>
+
+	body {
+		font-family: Arial, sans-serif;
+		background-color: #0F172A;
+		text-align: center;
+		padding: 50px;
+	}
+	#container {
+		background-color: #1E293B;
+		box-shadow: 0 0 10px #1D4ED8;
+		width: 400px;
+		height: 100px;
+		padding: 20px;
+		
+	}
+</style>
+</head>
+<body>
+
+<div id="container">
+	<label for="inputdate">Enter Date:</label>
+	<input type="date" id="inputdate"><br><br>
+
+<button onclick="calculateDay()">Calculate Day</button><br>
+Your Answer Will Be Displayed Here:<p id="result"></p>
+</div>
 
 <script>
 	
-	var	today=new Date();
+function calculateDay() {
+	var	today=new Date(document.getElementById("inputdate").value);
 	var	day=today.getDay();
 	var	daylist=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 
-	document.write("Today is " + daylist[day] + ".");
+	document.getElementById("result").innerHTML = "Today is " + daylist[day] + ".";
 	console.log("Today is " + daylist[day] + ".");
 
 	var hour = today.getHours();
@@ -27,10 +56,9 @@
 	if (hour===0 && prepand==="PM") 
 		if (minutes) {}
 	{}
-</script>
+}
 
-</head>
-<body>
+</script>
 
 </body>
 </html>

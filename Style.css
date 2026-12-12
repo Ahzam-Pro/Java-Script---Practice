@@ -12,6 +12,9 @@ button {
     font-family: inherit;
     text-align: center;
     border-radius: 4px;
+    width: 200px; 
+    height: 20px
+
 }
 
 button:hover {
@@ -91,7 +94,7 @@ footer > button {
 }
 
 .heading3:hover {
-    background-color: #176340d0;
+    background-color: #8a5cf633;
     box-shadow: 0 0 10px #D6AD55;
 }
 
