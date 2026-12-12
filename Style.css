@@ -18,6 +18,8 @@ button:hover {
     border-radius: 6px;
     background-color: #121212;
     text-shadow: 2px 2px 5px #D6AD55;
+    border: 1px solid #ffd700;
+    box-shadow: 0px 0px 8px #f59e0b;
 }
 
 h1 {
@@ -29,6 +31,10 @@ h1 {
     word-spacing: 1px;
 }
 
+h3{
+    margin-top: 0px;
+}
+
 #Welcome_para {
     text-align: justify;
     text-indent: 20px;
@@ -37,6 +43,10 @@ h1 {
 
 .Links_Buttons button {
     text-align: left;
+}
+
+.topic:hover {
+    box-shadow: 0 0 10px #8484FC73;
 }
 
 #intro {
@@ -62,14 +72,33 @@ footer > button {
 .topic > h2 {
     text-align: left;
     margin: 0;
-    padding: 0;
+    padding: 4px;
+}
+
+.subtopic3 {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.heading3 {
+    margin: 10px;
+    padding: 10px;
+    flex: 1;
+    box-shadow: 0 0 10px #8484FC73;
+}
+
+.heading3:hover {
+    background-color: #176340d0;
+    box-shadow: 0 0 10px #D6AD55;
 }
 
 .topic {
     border: 2px solid #1D4ED8;
     margin: 10px;
     padding: 20px;
-    text-align: center;
     background-color: #1E293B;
 }
 
