@@ -11,7 +11,7 @@
 		font-family: Arial, sans-serif;
 		background-color: #0F172A;
 		text-align: center;
-		padding: 50px;
+		justify-content: center;
 	}
 	#container {
 		background-color: #1E293B;
@@ -19,18 +19,27 @@
 		width: 400px;
 		height: 100px;
 		padding: 20px;
-		
 	}
+
+	.input-container {
+		color: #FFFFFF;
+		background-color: #8a5cf633;
+		padding: 5px;
+		margin: 5px;
+	}
+
 </style>
 </head>
 <body>
 
 <div id="container">
-	<label for="inputdate">Enter Date:</label>
-	<input type="date" id="inputdate"><br><br>
+	<div class="input-container">
+		<label for="inputdate">Enter Date:</label>
+		<input type="date" id="inputdate"><br>
+	</div>
 
 <button onclick="calculateDay()">Calculate Day</button><br>
-Your Answer Will Be Displayed Here:<p id="result"></p>
+Your answer:<span id="result"></span>
 </div>
 
 <script>
@@ -40,8 +49,7 @@ function calculateDay() {
 	var	day=today.getDay();
 	var	daylist=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 
-	document.getElementById("result").innerHTML = "Today is " + daylist[day] + ".";
-	console.log("Today is " + daylist[day] + ".");
+	document.getElementById("result").innerHTML = "The Day is " + daylist[day] + ".";
 
 	var hour = today.getHours();
 	var minutes = today.getMinutes();
