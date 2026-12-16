@@ -24,9 +24,12 @@ body {
 	color: #8a5cf6;
 	background-color: #8a5cf633;
 	border: 1px solid #8a5cf6;
-	box-shadow: 0 0 5px #8a5cf6;
 	border-radius: 5px;
 	margin: 5px;
+}
+
+input-container:hover {
+	box-shadow: 0 0 10px #8a5cf6;
 }
 
 input {

@@ -36,7 +36,7 @@ function calculation() {
 	var percentage = obtmarks/totalmarks*100;
 
 	if(percentage > 100 || percentage < 0) {
-		alert("Please Enter Valid Marks");
+		alert("Your Marks is more than Total Marks or less than 0. Please Enter Correct Marks");
 	} else{
 		document.getElementById("result").innerHTML = percentage + " %";
 	}
