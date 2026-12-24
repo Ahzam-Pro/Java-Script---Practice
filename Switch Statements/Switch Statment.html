@@ -1,20 +1,34 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <link rel="stylesheet" href="../Input_Box.css">
     <title>Fix Num Cal</title>
+<style>
+
+
+    
+</style>
 </head>
 <body>
 
-<label for="num_1">Enter First Number</label>
+<div id="container">
+    <span style="font-weight: bold; font-size: 20px;">Calculator</span>
+
+<div class="input-container">
+<label for="num_1">Enter First Number: </label>
 <input type="number" id="num_1" name="num_1" placeholder="First Num" required><br>
+</div>
 
-<label for="num_2">Enter Second Number</label>
+<div class="input-container">
+<label for="num_2">Enter Second Number: </label>
 <input type="number" id="num_2" name="num_2" placeholder="Second Num" required><br>
+</div>
 
-<button type="submit" onclick="showResult()">Submit Numbers</button><br>
+<button class="input-container" type="submit" onclick="showResult()">Submit Numbers</button><br>
 
-You Answer Will Display here: <br>
+You Answer Will Display here: 
 <p id="Cal_Result"></p>
+</div>
 
 <script>
 

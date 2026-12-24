@@ -20,6 +20,10 @@ body {
 	border-radius: 10px;
 }
 
+#container:hover {
+	box-shadow: 0 0 20px #8a5cf6;
+}
+
 .input-container, input {
 	color: #8a5cf6;
 	background-color: #8a5cf633;
@@ -28,11 +32,31 @@ body {
 	margin: 5px;
 }
 
-input-container:hover {
-	box-shadow: 0 0 10px #8a5cf6;
+.input-container {
+	display: flex;
+	flex-direction: row;
+	padding-left: 5px;
+	justify-content: space-between;
 }
 
 input {
+	padding-right: 5px;
+	text-align: right;
 	color: #ffff;
 	box-shadow: none;
+	display: flex;
+	justify-content: center;
+}
+
+.input-container:hover {
+	box-shadow: 0 0 10px #8a5cf6;
+}
+
+button.input-container {
+	justify-content: center;
+	padding: 3px;
+}
+
+#result {
+	text-align: left;
 }
